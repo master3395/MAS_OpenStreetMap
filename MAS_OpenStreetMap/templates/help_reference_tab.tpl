@@ -1,0 +1,24 @@
+<h3>{$mod->Lang('help_ref_heading_params')|escape:'html'}</h3>
+<p>{$mod->Lang('help_ref_params_intro')|escape:'html'}</p>
+<table class="pagetable" style="max-width:100%;">
+  <thead>
+    <tr>
+      <th>{$mod->Lang('help_ref_col_param')|escape:'html'}</th>
+      <th>{$mod->Lang('help_ref_col_desc')|escape:'html'}</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><code>lat</code></td><td>{$mod->Lang('help_ref_lat')|escape:'html'}</td></tr>
+    <tr><td><code>lon</code></td><td>{$mod->Lang('help_ref_lon')|escape:'html'}</td></tr>
+    <tr><td><code>zoom</code></td><td>{$mod->Lang('help_ref_zoom')|escape:'html'}</td></tr>
+    <tr><td><code>height</code></td><td>{$mod->Lang('help_ref_height')|escape:'html'}</td></tr>
+    <tr><td><code>width</code></td><td>{$mod->Lang('help_ref_width')|escape:'html'}</td></tr>
+    <tr><td><code>theme</code></td><td>{$mod->Lang('help_ref_theme')|escape:'html'}</td></tr>
+    <tr><td><code>shape</code></td><td>{$mod->Lang('help_ref_shape')|escape:'html'}</td></tr>
+    <tr><td><code>controls</code></td><td>{$mod->Lang('help_ref_controls')|escape:'html'}</td></tr>
+    <tr><td><code>marker</code></td><td>{$mod->Lang('help_ref_marker')|escape:'html'}</td></tr>
+    <tr><td><code>marker_lat</code></td><td>{$mod->Lang('help_ref_marker_lat')|escape:'html'}</td></tr>
+    <tr><td><code>marker_lon</code></td><td>{$mod->Lang('help_ref_marker_lon')|escape:'html'}</td></tr>
+    <tr><td><code>marker_title</code></td><td>{$mod->Lang('help_ref_marker_title')|escape:'html'}</td></tr>
+  </tbody>
+</table>

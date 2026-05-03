@@ -1,0 +1,10 @@
+# Block direct HTTP access to optional local config (OpenLiteSpeed / LiteSpeed / Apache compatible)
+<Files "config.php">
+	Require all denied
+</Files>
+<Files "config.local.php">
+	Require all denied
+</Files>
+<FilesMatch "^config\.local\.(php|inc|bak)$">
+	Require all denied
+</FilesMatch>
