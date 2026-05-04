@@ -110,9 +110,6 @@ $lang['help_ref_theme'] = 'light (default OpenStreetMap tiles) or dark (Carto da
 $lang['help_ref_shape'] = 'rect, rounded, or circle. Circle draws a square map using height or min(width,height). Overrides the default from Settings.';
 $lang['help_ref_controls'] = '1 shows the visitor Light/Dark tile buttons; 0 hides them. If you omit this parameter, the map follows the "Visitor map style control" checkbox in Settings.';
 
-$lang['about_banner_title'] = 'About this module';
-$lang['about_banner_body'] = 'MAS_OpenStreetMap is maintained for NewsTargeted CMS Made Simple sites.';
-
 $lang['about_heading_module'] = 'Module details';
 $lang['about_label_name'] = 'Name:';
 $lang['about_label_version'] = 'Version:';
@@ -126,5 +123,7 @@ $lang['about_min_cms'] = 'Minimum CMS Made Simple:';
 $lang['about_min_php'] = 'Minimum PHP:';
 
 $lang['about_heading_summary'] = 'Summary';
+
+$lang['about_heading_changelog'] = 'Change history';
 
 $lang['changelog_revision_note'] = 'Changelog is read from CHANGELOG.md in the module folder.';

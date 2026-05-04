@@ -1,8 +1,4 @@
-<div class="information" style="margin-top: 12px; padding: 15px; background: #e8f4f8; border-left: 4px solid #2196F3;">
-  <p style="margin: 0;"><strong>{$mod->Lang('about_banner_title')|escape:'html'}</strong> {$mod->Lang('about_banner_body')|escape:'html'}</p>
-</div>
-
-<div class="pageoverflow" style="margin-top:16px;">
+<div class="pageoverflow" style="margin-top:12px;">
   <h3>{$mod->Lang('about_heading_module')|escape:'html'}</h3>
   <p><strong>{$mod->Lang('about_label_name')|escape:'html'}</strong> {$mod->GetName()|escape:'html'}</p>
   <p><strong>{$mod->Lang('about_label_version')|escape:'html'}</strong> {$mod->GetVersion()|escape:'html'}</p>

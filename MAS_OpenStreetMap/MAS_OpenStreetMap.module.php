@@ -1,6 +1,6 @@
 <?php
 /**
- * MAS_OpenStreetMap — OpenStreetMap embed for CMS Made Simple (MIT).
+ * MAS_OpenStreetMap: OpenStreetMap embed for CMS Made Simple (MIT).
  *
  * @author master3395
  */
@@ -43,7 +43,7 @@ final class MAS_OpenStreetMap extends CMSModule
 
     public function GetVersion()
     {
-        return '1.0.6';
+        return '1.0.7';
     }
 
     public function GetAuthor()
@@ -92,7 +92,16 @@ final class MAS_OpenStreetMap extends CMSModule
         $tpl->assign('mod', $this);
         $smarty->assign('mod', $this);
 
-        return (string) $tpl->fetch();
+        $html = (string) $tpl->fetch();
+        $changelogHtml = $this->GetChangeLog();
+        if ($changelogHtml !== '') {
+            $html .= '<div class="pageoverflow mas-osm-about-changelog" style="margin-top:16px;">'
+                . '<h3>' . cms_htmlentities($this->Lang('about_heading_changelog')) . '</h3>'
+                . $changelogHtml
+                . '</div>';
+        }
+
+        return $html;
     }
 
     public function GetChangeLog()
