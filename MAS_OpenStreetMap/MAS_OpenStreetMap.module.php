@@ -43,7 +43,7 @@ final class MAS_OpenStreetMap extends CMSModule
 
     public function GetVersion()
     {
-        return '1.0.7';
+        return '1.0.8';
     }
 
     public function GetAuthor()

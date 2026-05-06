@@ -1,5 +1,9 @@
 # MAS_OpenStreetMap changelog
 
+## 1.0.8 - 07.05.2026
+
+- Admin Help inner tabs no longer use nested `div#page_tabs` / `div#page_content`. Core `cms_initTabs()` targets every `div` under the module tab bar, which hid `#help_c` when clicking General, Using, or other help sub-tabs. Help now uses anchor tabs (`mas_osm_help_subtabs`) and scoped jQuery, matching the MAS_NotificationCenter fix.
+
 ## 1.0.7 - 05.05.2026
 
 - Module Manager and Extensions About (`GetAbout()`) now appends the same Change history content as `GetChangeLog()` from `CHANGELOG.md`.

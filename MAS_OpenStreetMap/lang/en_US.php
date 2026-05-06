@@ -1,6 +1,6 @@
 <?php
 $lang['friendlyname'] = 'MAS OpenStreetMap';
-$lang['moddescription'] = 'Embed OpenStreetMap-based maps (light or dark tiles), optional frame shapes, correct attribution, and an optional NewsTargeted donations tab.';
+$lang['moddescription'] = 'Open-source OpenStreetMap map embeds for CMSMS (Leaflet): light or dark tile presets, required attribution, admin defaults, optional visitor tile switcher, rounded or circle frames; optional donations tab. MIT license.';
 $lang['postinstall'] = 'MAS_OpenStreetMap installed. Grant "Manage MAS_OpenStreetMap" to trusted admins and review map defaults on the Settings tab.';
 $lang['postuninstall'] = 'MAS_OpenStreetMap removed.';
 $lang['really_uninstall'] = 'Remove MAS_OpenStreetMap and its permission? Map preferences will be deleted.';
